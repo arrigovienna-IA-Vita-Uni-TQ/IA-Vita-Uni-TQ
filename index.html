@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="index,follow">
+  <title>L’Intelligenza artificiale, la Vita, l’Universo e Tutto Quanto — Sitografia e Link</title>
+  <style>
+    :root { color-scheme: light; }
+    html, body { min-height: 100%; margin: 0; }
+    body { font-family: system-ui, sans-serif; color: #1e293b; background: #f8fafc; }
+    #status { max-width: 42rem; margin: 12vh auto; padding: 1.5rem; line-height: 1.6; }
+    #status a { color: #1d4ed8; overflow-wrap: anywhere; }
+  </style>
+</head>
+<body>
+  <main id="status" role="status" aria-live="polite">
+    <p>Caricamento della sitografia…</p>
+  </main>
+  <script>
+    // Reuse the repository's complete HTML source so all its original content
+    // and active links stay in sync with pagina_elenco_link_html.txt.
+    const source = 'https://raw.githubusercontent.com/arrigovienna-IA-Vita-Uni-TQ/IA-Vita-Uni-TQ/main/pagina_elenco_link_html.txt';
+    fetch(source)
+      .then(response => {
+        if (!response.ok) throw new Error('HTTP ' + response.status);
+        return response.text();
+      })
+      .then(html => {
+        document.open();
+        document.write(html);
+        document.close();
+      })
+      .catch(() => {
+        document.getElementById('status').innerHTML =
+          '<p>Non è stato possibile caricare la pagina. Puoi aprire direttamente il <a href="' + source + '">file originale della sitografia</a>.</p>';
+      });
+  </script>
+</body>
+</html>
