@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>L’Intelligenza artificiale, la Vita, l’Universo e Tutto Quanto — Sitografia e Link</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card-bg: #ffffff;
+      --text: #1e293b;
+      --muted: #64748b;
+      --accent: #1d4ed8;
+      --accent-hover: #1e40af;
+      --border: #e2e8f0;
+      --tag-bg: #eff6ff;
+    }
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    header {
+      background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
+      color: #ffffff;
+      padding: 2.5rem 1.25rem;
+      text-align: center;
+    }
+    header .author {
+      font-size: 0.95rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #93c5fd;
+      margin: 0 0 0.5rem 0;
+      font-weight: 600;
+    }
+    header h1 {
+      margin: 0;
+      font-size: clamp(1.5rem, 3vw, 2.25rem);
+      font-weight: 700;
+      line-height: 1.25;
+    }
+    header .subtitle {
+      margin: 0.5rem 0 0 0;
+      font-size: 1.1rem;
+      font-style: italic;
+      color: #cbd5e1;
+    }
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 1.5rem 1.25rem 4rem 1.25rem;
+    }
+    .intro-box {
+      background: var(--card-bg);
+      border-left: 4px solid var(--accent);
+      border-radius: 8px;
+      padding: 1rem 1.25rem;
+      margin-bottom: 1.5rem;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+      font-size: 0.98rem;
+    }
+    .controls {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: rgba(248, 250, 252, 0.95);
+      backdrop-filter: blur(6px);
+      padding: 0.75rem 0;
+      margin-bottom: 1.25rem;
+      border-bottom: 1px solid var(--border);
+    }
+    .search-input {
+      width: 100%;
+      padding: 0.65rem 1rem;
+      font-size: 0.95rem;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      outline: none;
+      transition: border-color 0.15s;
+    }
+    .search-input:focus {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px rgba(29, 78, 216, 0.12);
+    }
+    .toc {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+      margin-top: 0.65rem;
+    }
+    .toc a {
+      text-decoration: none;
+      font-size: 0.82rem;
+      color: var(--accent);
+      background: var(--tag-bg);
+      border: 1px solid #bfdbfe;
+      padding: 0.25rem 0.6rem;
+      border-radius: 999px;
+      transition: background 0.15s, color 0.15s;
+    }
+    .toc a:hover {
+      background: var(--accent);
+      color: #ffffff;
+    }
+    .chapter-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.5rem;
+      margin-bottom: 1.5rem;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+      scroll-margin-top: 7.5rem;
+    }
+    .chapter-card h2 {
+      margin: 0 0 1rem 0;
+      padding-bottom: 0.5rem;
+      border-bottom: 2px solid var(--border);
+      font-size: 1.3rem;
+      color: #0f172a;
+    }
+    .chapter-card h3 {
+      margin: 1.25rem 0 0.6rem 0;
+      font-size: 1.05rem;
+      color: #334155;
+    }
+    .link-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+    .link-item {
+      padding: 0.55rem 0;
+      border-bottom: 1px solid #f1f5f9;
+      word-break: break-word;
+      overflow-wrap: anywhere;
+    }
+    .link-item:last-child {
+      border-bottom: none;
+    }
+    .link-item a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    .link-item a:hover {
+      color: var(--accent-hover);
+      text-decoration: underline;
+    }
+    .empty-msg {
+      color: var(--muted);
+      font-style: italic;
+      margin: 0.25rem 0;
+    }
+    footer {
+      margin-top: 2rem;
+      padding: 1.25rem;
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      color: var(--muted);
+      font-size: 0.9rem;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <p class="author">Arrigo Vienna</p>
+    <h1>L’Intelligenza artificiale, la Vita, l’Universo e Tutto Quanto</h1>
+    <p class="subtitle">Homo sapiens a un punto di svolta</p>
+  </header>
+
+  <main class="container">
+    <div class="intro-box">
+      Qui il lettore può trovare l&#x27;elenco completo dei link suddivisi per capitoli, con il riferimento alla nota, con  i collegamenti attivi.
+    </div>
+
+    <div class="controls">
+      <input type="search" id="searchBox" class="search-input" placeholder="Filtra per numero di nota, parola chiave o URL (es. Nota 42, Anthropic, Treccani)..." aria-label="Filtra collegamenti">
+      <nav class="toc" aria-label="Indice dei capitoli">
+          <a href="#glossario-minimo">Glossario minimo</a>
+          <a href="#i-menti-artificiali-superiori-in-arrivo">I - Menti artificiali superiori in arrivo</a>
+          <a href="#ii-pensare-in-artificiale">II - Pensare in artificiale</a>
+          <a href="#iii-cum-conscientia-vel-absentia">III - Cum conscientia vel absentia</a>
+          <a href="#iv-il-corpo-e-oltre">IV - Il corpo e oltre</a>
+          <a href="#v-il-ritorno-del-serpente">V - Il ritorno del serpente</a>
+          <a href="#vi-fuori-controllo">VI - Fuori controllo</a>
+          <a href="#ultimo-capitolo">Ultimo capitolo</a>
+      </nav>
+    </div>
+
+      <section id="glossario-minimo" class="chapter-card">
+        <h2>Glossario minimo</h2>
+        <h3>Sitografia dei glossari</h3>
+        <ul class="link-list">
+          <li class="link-item"><a href="https://oa.inapp.gov.it/entities/publication/3f6812b2-03e3-4b16-8d61-5a30be3a2c24" target="_blank" rel="noopener noreferrer">https://oa.inapp.gov.it/entities/publication/3f6812b2-03e3-4b16-8d61-5a30be3a2c24</a> [Istituto Nazionale per l&#x27;Analisi delle Politiche Pubbliche]</li>
+          <li class="link-item"><a href="https://cloud.google.com/discover" target="_blank" rel="noopener noreferrer">https://cloud.google.com/discover</a> [Google Cloud]</li>
+          <li class="link-item"><a href="https://www.hpe.com/it/it/what-is.html" target="_blank" rel="noopener noreferrer">https://www.hpe.com/it/it/what-is.html</a> [Hewlett Packard Enterprise]</li>
+          <li class="link-item"><a href="https://www.treccani.it/enciclopedia/tecnologia_e_scienze_applicate/informatica/cibernetica_e_intelligenza_artificiale/" target="_blank" rel="noopener noreferrer">https://www.treccani.it/enciclopedia/tecnologia_e_scienze_applicate/informatica/cibernetica_e_intelligenza_artificiale/</a> [Treccani]</li>
+          <li class="link-item"><a href="https://www.ibm.com/it-it/think/topics/ai-guide" target="_blank" rel="noopener noreferrer">https://www.ibm.com/it-it/think/topics/ai-guide</a> [IBM]</li>
+          <li class="link-item"><a href="https://www.ultralytics.com/it/glossary" target="_blank" rel="noopener noreferrer">https://www.ultralytics.com/it/glossary</a> [Ultralytics]</li>
+          <li class="link-item"><a href="https://www.iso.org/es/contents/data/standard/07/42/74296.html" target="_blank" rel="noopener noreferrer">https://www.iso.org/es/contents/data/standard/07/42/74296.html</a> [Standard ISO - a pagamento]</li>
+          <li class="link-item"><a href="https://developers.google.com/machine-learning/glossary/fundamentals?hl=it" target="_blank" rel="noopener noreferrer">https://developers.google.com/machine-learning/glossary/fundamentals?hl=it</a> [Google - avanzato, per sviluppatori]</li>
+        </ul>
+        <h3>Corsi online gratuiti per non specialisti</h3>
+        <ul class="link-list">
+          <li class="link-item"><em>(<strong>nel testo – Università di Helsinki, </strong><strong>MinnaLearn</strong>)</em> <a href="https://www.elementsofai.it/" target="_blank" rel="noopener noreferrer">https://www.elementsofai.it/</a></li>
+          <li class="link-item"><em>(<strong>nel testo – Università di Urbino</strong>)</em> <a href="https://mooc.uniurb.it/wp/aimooc/" target="_blank" rel="noopener noreferrer">https://mooc.uniurb.it/wp/aimooc/</a></li>
+          <li class="link-item"><em>(<strong>nel testo – Google Cloud</strong>)</em> <a href="https://cloud.google.com/learn/training?hl=it" target="_blank" rel="noopener noreferrer">https://cloud.google.com/learn/training?hl=it</a></li>
+          <li class="link-item"><em>(<strong>nel testo – Deeplearning.ai</strong>)</em> <a href="https://www.deeplearning.ai/courses/ai-for-everyone" target="_blank" rel="noopener noreferrer">https://www.deeplearning.ai/courses/ai-for-everyone</a></li>
+        </ul>
+      </section>
+      <section id="i-menti-artificiali-superiori-in-arrivo" class="chapter-card">
+        <h2>I - Menti artificiali superiori in arrivo</h2>
+        <ul class="link-list">
+          <li class="link-item"><em><strong>(</strong><strong>Nota 1</strong><strong>)</strong></em> <a href="https://openai.com/it-IT/index/our-principles/" target="_blank" rel="noopener noreferrer">https://openai.com/it-IT/index/our-principles/</a></li>
+          <li class="link-item"><em><strong>(</strong><strong>Nota 3</strong><strong>)</strong></em> <a href="https://library.sparai.org/reports/expert-survey-on-progress-in-ai-5docsn/" target="_blank" rel="noopener noreferrer">https://library.sparai.org/reports/expert-survey-on-progress-in-ai-5docsn/</a></li>
+          <li class="link-item"><em>(<strong>Nota 4</strong>)</em> <a href="https://www.ibm.com/it-it/think/topics/artificial-general-intelligence" target="_blank" rel="noopener noreferrer">https://www.ibm.com/it-it/think/topics/artificial-general-intelligence</a></li>
+          <li class="link-item"><em><strong>(</strong><strong>Nota 5</strong><strong>)</strong></em> <a href="https://arxiv.org/pdf/2311.02462" target="_blank" rel="noopener noreferrer">https://arxiv.org/pdf/2311.02462</a></li>
+          <li class="link-item"><em>(<strong>Nota 6</strong>)</em> <a href="https://www.amcompute.com/blog/nvidia-gpu-generations" target="_blank" rel="noopener noreferrer">https://www.amcompute.com/blog/nvidia-gpu-generations</a></li>
+          <li class="link-item"><em>(<strong>Nota 7</strong>)</em> <a href="https://www.anthropic.com/institute/recursive-self-improvement" target="_blank" rel="noopener noreferrer">https://www.anthropic.com/institute/recursive-self-improvement</a></li>
+          <li class="link-item"><em>(<strong>Nota 10</strong>)</em> <a href="https://huggingface.co/blog/daya-shankar/open-source-llm-models-to-run-locally" target="_blank" rel="noopener noreferrer">https://huggingface.co/blog/daya-shankar/open-source-llm-models-to-run-locally</a></li>
+          <li class="link-item"><em>(<strong>Nota 11</strong>)</em> <a href="https://inventivehq.com/blog/local-llm-performance-what-to-expect" target="_blank" rel="noopener noreferrer">https://inventivehq.com/blog/local-llm-performance-what-to-expect</a></li>
+          <li class="link-item"><em>(<strong>Nota 12</strong>)</em> <a href="https://lapis.lvrpiz.com/en/blog/llama-3-2-on-iphone-local-chat" target="_blank" rel="noopener noreferrer">https://lapis.lvrpiz.com/en/blog/llama-3-2-on-iphone-local-chat</a></li>
+          <li class="link-item"><em>(<strong>Nota 12</strong>)</em> <a href="https://pytorch.org/blog/unleashing-ai-mobile/" target="_blank" rel="noopener noreferrer">https://pytorch.org/blog/unleashing-ai-mobile/</a></li>
+          <li class="link-item"><em>(<strong>Nota 13</strong>)</em> <a href="https://www.anthropic.com/research/ai-expectations-gap" target="_blank" rel="noopener noreferrer">https://www.anthropic.com/research/ai-expectations-gap</a></li>
+          <li class="link-item"><em>(<strong>Nota 14</strong>)</em> <a href="https://garymarcus.substack.com/p/the-ai-bubble-is-all-over-now-baby" target="_blank" rel="noopener noreferrer">https://garymarcus.substack.com/p/the-ai-bubble-is-all-over-now-baby</a></li>
+          <li class="link-item"><em>(<strong>Nota 14</strong>)</em> <a href="https://ibm.github.io/neuro-symbolic-ai/" target="_blank" rel="noopener noreferrer">https://ibm.github.io/neuro-symbolic-ai/</a></li>
+          <li class="link-item"><em>(<strong>Nota 17</strong>)</em> <a href="https://it.wikipedia.org/wiki/Luddismo" target="_blank" rel="noopener noreferrer">https://it.wikipedia.org/wiki/Luddismo</a></li>
+          <li class="link-item"><em>(<strong>Nota 18</strong>)</em> <a href="https://openai.com/it-IT/index/chatgpt-memory-dreaming/" target="_blank" rel="noopener noreferrer">https://openai.com/it-IT/index/chatgpt-memory-dreaming/</a></li>
+          <li class="link-item"><em>(<strong>Nota 21</strong>)</em> <a href="http://hai.stanford.edu/ai-index/2026-ai-index-report" target="_blank" rel="noopener noreferrer">http://hai.stanford.edu/ai-index/2026-ai-index-report</a></li>
+          <li class="link-item"><em>(<strong>Nota 23</strong>)</em> <a href="https://en.wikipedia.org/wiki/United_States_New_Export_Controls_on_Advanced_Computing_and_Semiconductors_to_China" target="_blank" rel="noopener noreferrer">https://en.wikipedia.org/wiki/United_States_New_Export_Controls_on_Advanced_Computing_and_Semiconductors_to_China</a></li>
+          <li class="link-item"><em>(<strong>Nota 24</strong>)</em> <a href="https://www.polimi.it/il-politecnico/news/dettaglio-news/milano-capitale-data-center-mappatura-politecnico-di-milano" target="_blank" rel="noopener noreferrer">https://www.polimi.it/il-politecnico/news/dettaglio-news/milano-capitale-data-center-mappatura-politecnico-di-milano</a></li>
+          <li class="link-item"><em>(<strong>Nota 25</strong>)</em> <a href="https://www.colliers.com/en-it/research/data-center-market-report" target="_blank" rel="noopener noreferrer">https://www.colliers.com/en-it/research/data-center-market-report</a></li>
+          <li class="link-item"><em>(<strong>Nota 26</strong>)</em> <a href="https://www.fortuneita.com/2026/04/02/leffetto-isola-di-calore-dei-data-center/" target="_blank" rel="noopener noreferrer">https://www.fortuneita.com/2026/04/02/leffetto-isola-di-calore-dei-data-center/</a></li>
+          <li class="link-item"><em>(<strong>Nota 27</strong>)</em> <a href="https://www.theguardian.com/us-news/2026/jul/14/new-york-moratorium-ai-datacenters" target="_blank" rel="noopener noreferrer">https://www.theguardian.com/us-news/2026/jul/14/new-york-moratorium-ai-datacenters</a></li>
+          <li class="link-item"><em>(<strong>Nota 28</strong>)</em> <a href="https://www.multistate.us/insider/2026/6/22/state-data-center-policy-shifts-as-governors-impose-new-restrictions" target="_blank" rel="noopener noreferrer">https://www.multistate.us/insider/2026/6/22/state-data-center-policy-shifts-as-governors-impose-new-restrictions</a></li>
+          <li class="link-item"><em>(<strong>Nota 29</strong>)</em> <a href="https://manager.it/tecniche-green-ai-riduzione-consumi/" target="_blank" rel="noopener noreferrer">https://manager.it/tecniche-green-ai-riduzione-consumi/</a></li>
+          <li class="link-item"><em>(<strong>Nota 30</strong>)</em> <a href="https://www.fortuneita.com/2026/11/06/tech-in-rosso-a-wall-street-paura-per-il-rallentamento-dei-data-center-ai/" target="_blank" rel="noopener noreferrer">https://www.fortuneita.com/2026/11/06/tech-in-rosso-a-wall-street-paura-per-il-rallentamento-dei-data-center-ai/</a></li>
+          <li class="link-item"><em>(<strong>Nota 31</strong>)</em> <a href="https://www.iea.org/reports/key-questions-on-energy-and-ai" target="_blank" rel="noopener noreferrer">https://www.iea.org/reports/key-questions-on-energy-and-ai</a></li>
+          <li class="link-item"><em>(<strong>Nota 33</strong>)</em> <a href="https://doi.org/10.48550/arXiv.2606.15708" target="_blank" rel="noopener noreferrer">https://doi.org/10.48550/arXiv.2606.15708</a></li>
+          <li class="link-item"><em>(<strong>Nota 36</strong>)</em> <a href="https://www.resemble.ai/resources/understanding-ai-watermarking-importance" target="_blank" rel="noopener noreferrer">https://www.resemble.ai/resources/understanding-ai-watermarking-importance</a></li>
+          <li class="link-item"><em>(<strong>Nota 39</strong>)</em> <a href="https://openai.com/it-IT/index/hugging-face-incident-and-the-road-ahead/" target="_blank" rel="noopener noreferrer">https://openai.com/it-IT/index/hugging-face-incident-and-the-road-ahead/</a></li>
+          <li class="link-item"><em>(<strong>Nota 39</strong>)</em> <a href="https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/" target="_blank" rel="noopener noreferrer">https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/</a></li>
+          <li class="link-item"><em>(<strong>Nota 40</strong>)</em> <a href="https://darioamodei.com/post/we-must-pace-the-frontier" target="_blank" rel="noopener noreferrer">https://darioamodei.com/post/we-must-pace-the-frontier</a></li>
+          <li class="link-item"><em>(<strong>Nota 41</strong>)</em> <a href="https://www.cbsnews.com/news/google-ai-chatbot-threatening-message-human-please-die/" target="_blank" rel="noopener noreferrer">https://www.cbsnews.com/news/google-ai-chatbot-threatening-message-human-please-die/</a></li>
+          <li class="link-item"><em>(<strong>Nota 42</strong>)</em> <a href="https://www.anthropic.com/constitution" target="_blank" rel="noopener noreferrer">https://www.anthropic.com/constitution</a></li>
+          <li class="link-item"><em>(<strong>Nota 44</strong>)</em> <a href="https://www.anthropic.com/news/2026-usage-policy-update" target="_blank" rel="noopener noreferrer">https://www.anthropic.com/news/2026-usage-policy-update</a></li>
+          <li class="link-item"><em>(<strong>Nota 45</strong>)</em> <a href="https://it.wikipedia.org/wiki/Tre_leggi_della_robotica" target="_blank" rel="noopener noreferrer">https://it.wikipedia.org/wiki/Tre_leggi_della_robotica</a></li>
+        </ul>
+      </section>
+      <section id="ii-pensare-in-artificiale" class="chapter-card">
+        <h2>II - Pensare in artificiale</h2>
+        <ul class="link-list">
+          <li class="link-item"><em>(<strong>Nota 50</strong>)</em> <a href="https://www.neuronpedia.org/" target="_blank" rel="noopener noreferrer">https://www.neuronpedia.org/</a></li>
+          <li class="link-item"><em>(<strong>Nota 57</strong>)</em> <a href="https://openai.com/it-IT/index/navier-stokes-solution/" target="_blank" rel="noopener noreferrer">https://openai.com/it-IT/index/navier-stokes-solution/</a></li>
+          <li class="link-item"><em>(<strong>Nota 58</strong>)</em> <a href="https://www.eai.enea.it/dallia-alla-blockchain-trasformazione-digitale-e-tecnologie-abilitanti-per-la-transizione-energetica/le-interviste/lintelligenza-artificiale-e-un-ossimoro.html" target="_blank" rel="noopener noreferrer">https://www.eai.enea.it/dallia-alla-blockchain-trasformazione-digitale-e-tecnologie-abilitanti-per-la-transizione-energetica/le-interviste/lintelligenza-artificiale-e-un-ossimoro.html</a></li>
+          <li class="link-item"><em>(<strong>Nota 59</strong>)</em> <a href="https://www.corriere.it/la-lettura/orizzonti/16_settembre_29/intervista-frans-de-waal-studioso-torino-spiritualita-eba68ae4-8644-11e6-9ddf-2c9d29242dcc.shtml" target="_blank" rel="noopener noreferrer">https://www.corriere.it/la-lettura/orizzonti/16_settembre_29/intervista-frans-de-waal-studioso-torino-spiritualita-eba68ae4-8644-11e6-9ddf-2c9d29242dcc.shtml</a></li>
+        </ul>
+      </section>
+      <section id="iii-cum-conscientia-vel-absentia" class="chapter-card">
+        <h2>III - Cum conscientia vel absentia</h2>
+        <ul class="link-list">
+          <li class="link-item"><em>(<strong>Nota 67</strong>)</em> <a href="http://aimortality.org/" target="_blank" rel="noopener noreferrer">http://aimortality.org/</a></li>
+          <li class="link-item"><em>(<strong>Nota 67</strong>)</em> <a href="https://en.wikipedia.org/wiki/Deaths_linked_to_chatbots" target="_blank" rel="noopener noreferrer">https://en.wikipedia.org/wiki/Deaths_linked_to_chatbots</a></li>
+          <li class="link-item"><em>(<strong>Nota 68</strong>)</em> <a href="https://www.anthropic.com/research/self-replicating-ai" target="_blank" rel="noopener noreferrer">https://www.anthropic.com/research/self-replicating-ai</a></li>
+          <li class="link-item"><em>(<strong>Nota 74</strong>)</em> <a href="https://direct.mit.edu/artl" target="_blank" rel="noopener noreferrer">https://direct.mit.edu/artl</a></li>
+          <li class="link-item"><em>(<strong>Nota 75</strong>)</em> <a href="https://alife.org/" target="_blank" rel="noopener noreferrer">https://alife.org/</a></li>
+          <li class="link-item"><em>(<strong>Nota 76</strong>)</em> <a href="https://www.repubblica.it/esteri/2023/12/04/video/ecco_gli_anthrobot_robot_biologici_costruiti_con_cellule_umane_in_grado_di_curarci_dallinterno-422476384/" target="_blank" rel="noopener noreferrer">https://www.repubblica.it/esteri/2023/12/04/video/ecco_gli_anthrobot_robot_biologici_costruiti_con_cellule_umane_in_grado_di_curarci_dallinterno-422476384/</a></li>
+          <li class="link-item"><em>(<strong>Nota 77</strong>)</em> <a href="https://www.buildacell.org/" target="_blank" rel="noopener noreferrer">https://www.buildacell.org/</a></li>
+          <li class="link-item"><em>(<strong>Nota 78</strong>)</em> <a href="https://it.wikipedia.org/wiki/Principio_di_indeterminazione_di_Heisenberg" target="_blank" rel="noopener noreferrer">https://it.wikipedia.org/wiki/Principio_di_indeterminazione_di_Heisenberg</a></li>
+          <li class="link-item"><em>(<strong>Nota 80</strong>)</em> <a href="https://www.pnas.org/doi/10.1073/pnas.2423211122" target="_blank" rel="noopener noreferrer">https://www.pnas.org/doi/10.1073/pnas.2423211122</a></li>
+          <li class="link-item"><em>(<strong>Nota 80</strong>)</em> <a href="https://www.eurekalert.org/news-releases/1146794" target="_blank" rel="noopener noreferrer">https://www.eurekalert.org/news-releases/1146794</a></li>
+        </ul>
+      </section>
+      <section id="iv-il-corpo-e-oltre" class="chapter-card">
+        <h2>IV - Il corpo e oltre</h2>
+        <ul class="link-list">
+          <li class="link-item"><em>(<strong>Nota 83</strong>)</em> <a href="https://www.futura-sciences.com/en/this-breakthrough-could-shrink-quantum-computers-to-a-size-you-wont-believe_32846/" target="_blank" rel="noopener noreferrer">https://www.futura-sciences.com/en/this-breakthrough-could-shrink-quantum-computers-to-a-size-you-wont-believe_32846/</a></li>
+          <li class="link-item"><em>(<strong>Nota 84</strong>)</em> <a href="https://news.mit.edu/2016/programming-language-living-cells-bacteria-0331" target="_blank" rel="noopener noreferrer">https://news.mit.edu/2016/programming-language-living-cells-bacteria-0331</a></li>
+          <li class="link-item"><em>(<strong>Nota 85</strong>)</em> <a href="https://engineering.princeton.edu/news/2026/04/27/new-3d-device-harnesses-living-brain-cells-computing" target="_blank" rel="noopener noreferrer">https://engineering.princeton.edu/news/2026/04/27/new-3d-device-harnesses-living-brain-cells-computing</a></li>
+          <li class="link-item"><em>(<strong>Nota 86</strong>)</em> <a href="https://corticallabs.com/" target="_blank" rel="noopener noreferrer">https://corticallabs.com/</a></li>
+          <li class="link-item"><em>(<strong>Nota 87</strong>)</em> <a href="https://medicine.nus.edu.sg/news/nus-medicine-dayone-and-cortical-labs-unveil-biological-data-center-prototype-in-singapore/" target="_blank" rel="noopener noreferrer">https://medicine.nus.edu.sg/news/nus-medicine-dayone-and-cortical-labs-unveil-biological-data-center-prototype-in-singapore/</a></li>
+          <li class="link-item"><em>(<strong>Nota 89</strong>)</em> <a href="https://pubmed.ncbi.nlm.nih.gov/31474560/" target="_blank" rel="noopener noreferrer">https://pubmed.ncbi.nlm.nih.gov/31474560/</a></li>
+          <li class="link-item"><em>(<strong>Nota 90</strong>)</em> <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6423994/" target="_blank" rel="noopener noreferrer">https://pmc.ncbi.nlm.nih.gov/articles/PMC6423994/</a></li>
+          <li class="link-item"><em>(<strong>Nota 92</strong>)</em> <a href="https://www.scienzaevita.org/organoidi-sfide-etiche-in-base-ai-diversi-modelli/" target="_blank" rel="noopener noreferrer">https://www.scienzaevita.org/organoidi-sfide-etiche-in-base-ai-diversi-modelli/</a></li>
+          <li class="link-item"><em>(<strong>Nota 94</strong>)</em> <a href="https://www.romecall.org/ai-ethics-an-abrahamic-commitment-to-the-rome-call-2/" target="_blank" rel="noopener noreferrer">https://www.romecall.org/ai-ethics-an-abrahamic-commitment-to-the-rome-call-2/</a></li>
+          <li class="link-item"><em>(<strong>Nota 96</strong>)</em> <a href="https://ojssulthan.com/asje/article/view/449" target="_blank" rel="noopener noreferrer">https://ojssulthan.com/asje/article/view/449</a></li>
+          <li class="link-item"><em>(<strong>Nota 98</strong>)</em> <a href="https://apnews.com/video/south-korean-buddhist-sect-welcomes-humanoid-robot-cc0932ae27b446a78324255136fa0b6c" target="_blank" rel="noopener noreferrer">https://apnews.com/video/south-korean-buddhist-sect-welcomes-humanoid-robot-cc0932ae27b446a78324255136fa0b6c</a></li>
+          <li class="link-item"><em>(<strong>Nota 101</strong>)</em> <a href="https://www.manzetti.eu/le-altre-invenzioni/automa/" target="_blank" rel="noopener noreferrer">https://www.manzetti.eu/le-altre-invenzioni/automa/</a></li>
+          <li class="link-item"><em>(<strong>Nota 103</strong>)</em> <a href="https://institute.bankofamerica.com/content/dam/transformation/physical-ai-part-2.pdf" target="_blank" rel="noopener noreferrer">https://institute.bankofamerica.com/content/dam/transformation/physical-ai-part-2.pdf</a></li>
+          <li class="link-item"><em>(<strong>Nota 104</strong>)</em> <a href="https://www.cs.cmu.edu/~epxing/Class/10715/reading/McCulloch.and.Pitts.pdf" target="_blank" rel="noopener noreferrer">https://www.cs.cmu.edu/~epxing/Class/10715/reading/McCulloch.and.Pitts.pdf</a></li>
+          <li class="link-item"><em>(<strong>Nota 105</strong>)</em> <a href="https://www.researchgate.net/publication/274513090_E_poi_venne_il_cervello_evoluzione_umana_ed_encefalizzazione_-_Next_came_the_brain_human_evolution_and_encephalisation" target="_blank" rel="noopener noreferrer">https://www.researchgate.net/publication/274513090_E_poi_venne_il_cervello_evoluzione_umana_ed_encefalizzazione_-_Next_came_the_brain_human_evolution_and_encephalisation</a></li>
+          <li class="link-item"><em>(<strong>Nota 105</strong>)</em> <a href="https://humanorigins.si.edu/human-characteristics/brains" target="_blank" rel="noopener noreferrer">https://humanorigins.si.edu/human-characteristics/brains</a></li>
+          <li class="link-item"><em>(<strong>Nota 106</strong>)</em> <a href="https://www.nobelprize.org/prizes/chemistry/1977/prigogine/facts/" target="_blank" rel="noopener noreferrer">https://www.nobelprize.org/prizes/chemistry/1977/prigogine/facts/</a></li>
+          <li class="link-item"><em>(<strong>Nota 107</strong>)</em> <a href="https://www.santafe.edu/" target="_blank" rel="noopener noreferrer">https://www.santafe.edu/</a></li>
+          <li class="link-item"><em>(<strong>Nota 110</strong>)</em> <a href="https://www.mdpi.com/3042-6448/2/1/6" target="_blank" rel="noopener noreferrer">https://www.mdpi.com/3042-6448/2/1/6</a></li>
+          <li class="link-item"><em>(<strong>Nota 116</strong>)</em> <a href="https://www.bbc.com/news/science-environment-43408961" target="_blank" rel="noopener noreferrer">https://www.bbc.com/news/science-environment-43408961</a></li>
+          <li class="link-item"><em>(<strong>Nota 118</strong>)</em> <a href="https://www.settimananews.it/teologia/quo-vadis-humanitas-ubi-est-teilhard/" target="_blank" rel="noopener noreferrer">https://www.settimananews.it/teologia/quo-vadis-humanitas-ubi-est-teilhard/</a></li>
+          <li class="link-item"><em>(<strong>Nota 119</strong>)</em> <a href="https://www.chiesadimilano.it/senza-categoria/pierre-teilhard-de-chardin-pioniere-del-dialogo-fra-scienza-e-fede-33173.html" target="_blank" rel="noopener noreferrer">https://www.chiesadimilano.it/senza-categoria/pierre-teilhard-de-chardin-pioniere-del-dialogo-fra-scienza-e-fede-33173.html</a></li>
+          <li class="link-item"><em>(<strong>Nota 120</strong>)</em> <a href="https://www.newyorker.com/tech/annals-of-technology/mormon-transhumanism-and-the-immortality-upgrade" target="_blank" rel="noopener noreferrer">https://www.newyorker.com/tech/annals-of-technology/mormon-transhumanism-and-the-immortality-upgrade</a></li>
+          <li class="link-item"><em>(<strong>Nota 122</strong>)</em> <a href="https://www.turingchurch.com/" target="_blank" rel="noopener noreferrer">https://www.turingchurch.com/</a></li>
+          <li class="link-item"><em>(<strong>Nota 122</strong>)</em> <a href="https://thetanoir.com/myth" target="_blank" rel="noopener noreferrer">https://thetanoir.com/myth</a></li>
+          <li class="link-item"><em>(<strong>Nota 123</strong>)</em> <a href="https://sovranidigitali.it/successionismo-ai-la-domanda-giusta/" target="_blank" rel="noopener noreferrer">https://sovranidigitali.it/successionismo-ai-la-domanda-giusta/</a></li>
+        </ul>
+      </section>
+      <section id="v-il-ritorno-del-serpente" class="chapter-card">
+        <h2>V - Il ritorno del serpente</h2>
+        <p class="empty-msg">Nessun link presente in questo capitolo</p>
+      </section>
+      <section id="vi-fuori-controllo" class="chapter-card">
+        <h2>VI - Fuori controllo</h2>
+        <ul class="link-list">
+          <li class="link-item"><em>(<strong>Nota 129</strong>)</em> <a href="https://cdn.openai.com/papers/gpt-4-system-card.pdf" target="_blank" rel="noopener noreferrer">https://cdn.openai.com/papers/gpt-4-system-card.pdf</a></li>
+          <li class="link-item"><em>(<strong>Nota 130</strong>)</em> <a href="https://deploymentsafety.openai.com/gpt-6-astra" target="_blank" rel="noopener noreferrer">https://deploymentsafety.openai.com/gpt-6-astra</a></li>
+          <li class="link-item"><em>(<strong>Nota 134</strong>)</em> <a href="https://www.duckduckgoose.ai/blog/psychological-impacts-of-deepfakes" target="_blank" rel="noopener noreferrer">https://www.duckduckgoose.ai/blog/psychological-impacts-of-deepfakes</a></li>
+          <li class="link-item"><em>(<strong>Nota 135</strong>)</em> <a href="https://www.stateofmind.it/2025/09/psicosi-intelligenza-artificiale-psicologia-digitale/" target="_blank" rel="noopener noreferrer">https://www.stateofmind.it/2025/09/psicosi-intelligenza-artificiale-psicologia-digitale/</a></li>
+          <li class="link-item"><em>(<strong>Nota 136</strong>)</em> <a href="https://en.wikipedia.org/wiki/Existential_risk_from_artificial_intelligence" target="_blank" rel="noopener noreferrer">https://en.wikipedia.org/wiki/Existential_risk_from_artificial_intelligence</a></li>
+          <li class="link-item"><em>(<strong>Nota 138</strong>)</em> <a href="https://www.bbc.com/news/av/science-environment-30289705" target="_blank" rel="noopener noreferrer">https://www.bbc.com/news/av/science-environment-30289705</a></li>
+          <li class="link-item"><em>(<strong>Nota 139</strong>)</em> <a href="https://www.anthropic.com/institute/measuring-pace-of-ai-development" target="_blank" rel="noopener noreferrer">https://www.anthropic.com/institute/measuring-pace-of-ai-development</a></li>
+          <li class="link-item"><em>(<strong>Nota 140</strong>)</em> <a href="https://www.raktimsingh.com/completeness-problem-mechanistic-interpretability/" target="_blank" rel="noopener noreferrer">https://www.raktimsingh.com/completeness-problem-mechanistic-interpretability/</a></li>
+          <li class="link-item"><em>(<strong>Nota 141</strong>)</em> <a href="https://darioamodei.com/post/we-must-pace-the-frontier" target="_blank" rel="noopener noreferrer">https://darioamodei.com/post/we-must-pace-the-frontier</a></li>
+          <li class="link-item"><em>(<strong>Nota 142</strong>)</em> <a href="https://aiimpacts.org/wp-content/uploads/2026/09/ESPAI2024.pdf" target="_blank" rel="noopener noreferrer">https://aiimpacts.org/wp-content/uploads/2026/09/ESPAI2024.pdf</a></li>
+          <li class="link-item"><em>(<strong>Nota 143</strong>)</em> <a href="https://www.sec.gov/Archives/edgar/data/2130357/000162828026068676/anthropicpbc-sx1ax1.htm" target="_blank" rel="noopener noreferrer">https://www.sec.gov/Archives/edgar/data/2130357/000162828026068676/anthropicpbc-sx1ax1.htm</a></li>
+          <li class="link-item"><em>(<strong>Nota 144</strong>)</em> <a href="https://www.axa.com/en/press/publications/future-risks-report-2026-report" target="_blank" rel="noopener noreferrer">https://www.axa.com/en/press/publications/future-risks-report-2026-report</a></li>
+          <li class="link-item"><em>(<strong>Nota 145</strong>)</em> <a href="https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)01714-9/abstract" target="_blank" rel="noopener noreferrer">https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(<strong>26</strong>)01714-9/abstract</a></li>
+          <li class="link-item"><em>(<strong>Nota 146</strong>)</em> <a href="https://arxiv.org/html/2608.20940v1" target="_blank" rel="noopener noreferrer">https://arxiv.org/html/2608.20940v1</a></li>
+          <li class="link-item"><em>(<strong>Nota 147</strong>)</em> <a href="https://arxiv.org/abs/2312.11671" target="_blank" rel="noopener noreferrer">https://arxiv.org/abs/2312.11671</a></li>
+          <li class="link-item"><em>(<strong>Nota 148</strong>)</em> <a href="https://www.anthropic.com/research/self-replicating-ai" target="_blank" rel="noopener noreferrer">https://www.anthropic.com/research/self-replicating-ai</a></li>
+          <li class="link-item"><em>(<strong>Nota 149</strong>)</em> <a href="https://www.digitaltoday.co.kr/en/view/113258/lecun-says-ai-running-out-of-control-is-science-fiction-world-models-could-be-alternative" target="_blank" rel="noopener noreferrer">https://www.digitaltoday.co.kr/en/view/113258/lecun-says-ai-running-out-of-control-is-science-fiction-world-models-could-be-alternative</a></li>
+        </ul>
+      </section>
+      <section id="ultimo-capitolo" class="chapter-card">
+        <h2>Ultimo capitolo</h2>
+        <ul class="link-list">
+          <li class="link-item"><em>(<strong>Nota 151</strong>)</em> <a href="https://huggingface.co/blog/daya-shankar/open-source-llm-models-to-run-locally" target="_blank" rel="noopener noreferrer">https://huggingface.co/blog/daya-shankar/open-source-llm-models-to-run-locally</a></li>
+          <li class="link-item"><em>(<strong>Nota 152</strong>)</em> <a href="https://www.europarl.europa.eu/doceo/document/TA-8-2017-0051_IT.html" target="_blank" rel="noopener noreferrer">https://www.europarl.europa.eu/doceo/document/TA-8-2017-0051_IT.html</a></li>
+          <li class="link-item"><em>(<strong>Nota 152</strong>)</em> <a href="https://www.research.unipd.it/bitstream/11577/3518064/1/22.-Moro-Persona-elettronica.pdf" target="_blank" rel="noopener noreferrer">https://www.research.unipd.it/bitstream/11577/3518064/1/22.-Moro-Persona-elettronica.pdf</a></li>
+          <li class="link-item"><em>(<strong>Nota 153</strong>)</em> <a href="https://sites.google.com/nyu.edu/nydeclaration/declaration" target="_blank" rel="noopener noreferrer">https://sites.google.com/nyu.edu/nydeclaration/declaration</a></li>
+          <li class="link-item"><em>(<strong>Nota 154</strong>)</em> <a href="https://www.quantamagazine.org/insects-and-other-animals-have-consciousness-experts-declare-20240419/" target="_blank" rel="noopener noreferrer">https://www.quantamagazine.org/insects-and-other-animals-have-consciousness-experts-declare-20240419/</a></li>
+          <li class="link-item"><em>(<strong>Nota 155</strong>)</em> <a href="https://www.google.com/search?q=https://www.scienzenotizie.it/2026/11/26/il-matematico-di-anthropic-ha-risolto-la-congettura-di-riemann-e-la-fine-della-matematica-00134723%23google_vignette" target="_blank" rel="noopener noreferrer">https://www.scienzenotizie.it/2026/11/26/il-matematico-di-anthropic-ha-risolto-la-congettura-di-riemann-e-la-fine-della-matematica-00134723#google_vignette</a></li>
+          <li class="link-item"><em>(<strong>Nota 157</strong>)</em> <a href="https://bohmian-mechanics.net/index.html" target="_blank" rel="noopener noreferrer">https://bohmian-mechanics.net/index.html</a></li>
+        </ul>
+      </section>
+
+    <footer>
+      <em>Le sezioni <strong>Nota sul titolo</strong>, <strong>Introduzione</strong>, <strong>Epilogo</strong>, <strong>Avvertenze finali</strong>, <strong>Appendice 1</strong> e <strong>Appendice 2</strong> non contengono collegamenti ipertestuali</em>
+    </footer>
+  </main>
+
+  <script>
+    const searchBox = document.getElementById('searchBox');
+    const sections = document.querySelectorAll('.chapter-card');
+
+    searchBox.addEventListener('input', function () {
+      const query = this.value.trim().toLowerCase();
+      sections.forEach(section => {
+        const items = section.querySelectorAll('.link-item');
+        if (items.length === 0) {
+          section.style.display = query === '' ? '' : 'none';
+          return;
+        }
+        let visibleCount = 0;
+        items.forEach(item => {
+          const match = item.textContent.toLowerCase().includes(query);
+          item.style.display = match ? '' : 'none';
+          if (match) visibleCount++;
+        });
+        section.style.display = visibleCount > 0 ? '' : 'none';
+      });
+    });
+  </script>
+</body>
+</html>
